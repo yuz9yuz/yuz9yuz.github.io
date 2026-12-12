@@ -31,7 +31,9 @@ Spring 2025: CSCE 689 - SPTP: NLP for Science
 ## What's New [[What's Not New...](old.md)]
 2026-07 to 2026-12 Invited to be a PC member of [KDD 2027](https://kdd2027.kdd.org) (Area Chair), [AAAI 2027](https://aaai.org/conference/aaai/aaai-27) (Senior Program Committee), [WWW 2027](https://www2027.thewebconf.org) (Area Chair), and [ACL 2027](https://2027.aclweb.org) (Senior Area Chair).
 
-2026-11-06 Selected for the [AAAI New Faculty Highlights Program](https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights-call-for-proposals)!
+2026-07-02 Attended [NeurIPS 2026](https://neurips.cc/Conferences/2026) in Atlanta, GA.
+
+2026-11-06 Selected for the [AAAI New Faculty Highlights Program](https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights)!
 
 2026-10-05 Gave a guest lecture (virtually) at York University.
 
