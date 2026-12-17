@@ -69,6 +69,10 @@ Spring 2025: CSCE 689 - SPTP: NLP for Science
 #### ("\*" indicates co-first authors. "\#" indicates co-corresponding authors. Unless otherwise specified, the paper is accepted as a research track long/regular paper.)
 
 ### Preprint
+_Re-Search: Dissecting LLM Ideation Through a Two-Player Questioning Game_ [[arXiv](https://arxiv.org/abs/2611.14487)]     
+Muhan Gao, Hangxiao Zhu, Xinqi Su, **Yu Zhang**, Daniel Khashabi, and Kuan-Hao Huang.     
+[arXiv:2611.14487](https://arxiv.org/abs/2611.14487).
+
 _CiteAnchor: Source-Aware Grounding for Hallucinated Citation Detection and Resolution_ [[arXiv](https://arxiv.org/abs/2610.30355)] [[code](https://github.com/oldwizard7/CiteANCHOR_code)] [[project page](https://oldwizard7.github.io/CiteANCHOR_website)] [[dataset](https://huggingface.co/datasets/cheney777/CiteResolve)]     
 Chenyi Tong, Ping Nie, and **Yu Zhang**.     
 [arXiv:2610.30355](https://arxiv.org/abs/2610.30355).
@@ -76,14 +80,6 @@ Chenyi Tong, Ping Nie, and **Yu Zhang**.
 _Knowledge Graphs as Files: An Agent Harness Where Tool Creation and Tool Use Co-Evolve_ [[arXiv](https://arxiv.org/abs/2610.18616)] [[code](https://github.com/leopoldwhite/DKGI)] [[project page](https://yuyangbai.com/dkgi)] [[dataset](https://huggingface.co/collections/yuyangbai/dkgi)]     
 Yuyang Bai, Yu Wang, and **Yu Zhang**.     
 [arXiv:2610.18616](https://arxiv.org/abs/2610.18616).
-
-_Co-Adaptive Rule Routing and Constraining for Structured Knowledge Retrieval_ [[arXiv](https://arxiv.org/abs/2610.14465)]     
-Zhisheng Qi, Haoyu Han, Jiaxi Li, Bing He, Huiyuan Chen, Franck Dernoncourt, Ryan Rossi, Mahantesh Halappanavar, Jin Lu, **Yu Zhang**, Tianming Liu, and Yu Wang.     
-[arXiv:2610.14465](https://arxiv.org/abs/2610.14465).
-
-_Filesystem-Based Memory for LLM Agents: Organization, Evolution, and Sustainability_ [[arXiv](https://arxiv.org/abs/2607.26637)]     
-Sizhe Zhou, Sheldon Yu, Hui Wei, Junda Wu, Siru Ouyang, Yizhu Jiao, Shijia Pan, Julian McAuley, **Yu Zhang**, Tong Yu, and Jiawei Han.     
-[arXiv:2607.26637](https://arxiv.org/abs/2607.26637).
 
 _Dr-DCI: Scaling Direct Corpus Interaction via Dynamic Workspace Expansion_ [[arXiv](https://arxiv.org/abs/2606.14885)] [[code](https://github.com/EigenTom/DR-DCI)]     
 Yi Lu, Zhuofeng Li, Ping Nie, Haoxiang Zhang, Yuyu Zhang, Kai Zou, Wenhu Chen, Jimmy Lin, Dongfu Jiang\#, and **Yu Zhang\#**.     
@@ -96,6 +92,17 @@ Yuyang Bai, Zhuofeng Li, Ping Nie, Jianwen Xie, Yu Wang, and **Yu Zhang**.
 _Survivors, Complainers, and Borderliners: Upward Bias in Online Discussions of Academic Conference Reviews_ [[arXiv](https://arxiv.org/abs/2509.16831)] [[code](https://github.com/yuz9yuz/UpwardBias)]     
 Hangxiao Zhu, Yian Yin\#, and **Yu Zhang\#**.     
 [arXiv:2509.16831](https://arxiv.org/abs/2509.16831).
+
+
+### 2027
+_Co-Adaptive Rule Routing and Constraining for Structured Knowledge Retrieval_ [[arXiv](https://arxiv.org/abs/2610.14465)]     
+Zhisheng Qi, Haoyu Han, Jiaxi Li, Bing He, Huiyuan Chen, Franck Dernoncourt, Ryan Rossi, Mahantesh Halappanavar, Jin Lu, **Yu Zhang**, Tianming Liu, and Yu Wang.     
+[ICLR 2027](https://iclr.cc/Conferences/2027). San Francisco, CA, USA.
+
+_Filesystem-Based Memory for LLM Agents: Organization, Evolution, and Sustainability_ [[arXiv](https://arxiv.org/abs/2607.26637)]     
+Sizhe Zhou, Sheldon Yu, Hui Wei, Junda Wu, Siru Ouyang, Yizhu Jiao, Shijia Pan, Julian McAuley, **Yu Zhang**, Tong Yu, and Jiawei Han.     
+[ICLR 2027](https://iclr.cc/Conferences/2027). San Francisco, CA, USA.
+
 
 ### 2026
 _Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction_ [[PDF](papers/neurips26.pdf)] [[arXiv](https://arxiv.org/abs/2605.05242)] [[code](https://github.com/DCI-Agent/DCI-Agent-Lite)] [[VentureBeat](https://venturebeat.com/orchestration/your-ai-agents-need-a-terminal-not-just-a-vector-database)]     
